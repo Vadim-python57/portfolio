@@ -15,7 +15,7 @@
 Интерактивный дашборд для мониторинга цен на Wildberries. Собирает данные через API, обрабатывает ошибки блокировки (фолбэк) и строит графики.
 *Стек: Python, Streamlit, Pandas, Plotly.*
 
-### 2. [AI-Job-Hunter](ссылка_на_репозиторий_2)
+### 2. [AI-Job-Hunter](https://github.com/Vadim-python57/job_hunter.py/tree/main)
 Скрипт для автоматического поиска вакансий на Хабр Карьере с генерацией уникальных сопроводительных писем и выгрузкой в Excel.
 *Стек: Python, BeautifulSoup, Pandas, Openpyxl.*
 
