@@ -19,7 +19,7 @@
 Скрипт для автоматического поиска вакансий на Хабр Карьере с генерацией уникальных сопроводительных писем и выгрузкой в Excel.
 *Стек: Python, BeautifulSoup, Pandas, Openpyxl.*
 
-### 3. [Freelance-AI](ссылка_на_репозиторий_3)
+### 3. [Freelance-AI](https://github.com/Vadim-python57/freelance_ai.py/tree/main)
 Умный сканер заказов для фрилансеров. Анализирует сложность, рекомендует цену и выдает прямые ссылки на биржи.
 *Стек: Python, Streamlit, Pandas.*
 
