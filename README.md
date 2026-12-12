@@ -11,7 +11,7 @@
 
 ## 🚀 Мои проекты
 
-### 1. [WB Analytics Pro](ссылка_на_репозиторий_1)
+### 1. [WB Analytics Pro](https://github.com/Vadim-python57/wb_analytics-pro/tree/main)
 Интерактивный дашборд для мониторинга цен на Wildberries. Собирает данные через API, обрабатывает ошибки блокировки (фолбэк) и строит графики.
 *Стек: Python, Streamlit, Pandas, Plotly.*
 
